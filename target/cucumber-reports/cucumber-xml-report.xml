@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite errors="0" failures="0" name="io.cucumber.core.plugin.JUnitFormatter" skipped="0" tests="1" time="35.524">
+    <testcase classname="Login Action" name="verify Login for Valid inputs" time="35.346">
+        <system-out><![CDATA[Given user is on Home page..................................................passed
+When user clicks on signin link.............................................passed
+Then verify title of next page..............................................passed
+When user enters username and password......................................passed
+And clicks on submit button.................................................passed
+Then connect established and display message as Successful..................passed
+And logout and close........................................................passed
+]]></system-out>
+    </testcase>
+</testsuite>
